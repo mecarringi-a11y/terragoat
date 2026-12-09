@@ -26,6 +26,33 @@
     		<log4j.version>2.14.0</log4j.version>
   	</properties>
 
+  	<repositories>
+		<repository>
+			<id>aikido</id>
+			<url>https://maven.aikido.io/2e23d0efbdbefac06a9eb</url>
+		</repository>
+	</repositories>
+
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>org.springframework</groupId>
+				<artifactId>spring-webmvc</artifactId>
+				<version>5.3.39-tuxcare.24</version>
+			</dependency>
+			<dependency>
+				<groupId>org.springframework</groupId>
+				<artifactId>spring-beans</artifactId>
+				<version>5.3.39-tuxcare.24</version>
+			</dependency>
+			<dependency>
+				<groupId>org.springframework</groupId>
+				<artifactId>spring-context</artifactId>
+				<version>5.3.39-tuxcare.24</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
   	<dependencies>
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
@@ -45,7 +72,7 @@
 	    	<dependency>
 		      <groupId>org.springframework</groupId>
 		      <artifactId>spring-core</artifactId>
-		      <version>5.3.0</version>
+		      <version>5.3.39-tuxcare.24</version>
 	    	</dependency>
 	</dependencies>
 	
